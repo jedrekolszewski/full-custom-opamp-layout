@@ -21,8 +21,7 @@ Design, physical layout, verification (DRC/LVS), and SPICE simulation of an unbu
 | PSRR+ (DC / 100 kHz) | 97.35 dB / 49.28 dB |
 | Dominant Pole | 4.51 kHz |
 | Unity-Gain Frequency f_T | 27.26 MHz |
-```[cite: 50]
 
-## Schematic & Layout Preview
+
 ![Schematic](screen_schemat.png)
 ![Layout](screen_layout.png)
